@@ -1,12 +1,12 @@
 const WHATSAPP_NUMBER = "919517340961";
 // Set a numeric price (in INR) below when confirmed. Leave null to show "Ask for Price".
 const products = [
- {id:"p1",name:"Classic Aviator",description:"Timeless metal aviators with a confident, clean silhouette.",image:"images/sunglasses-01.svg",price:null},
- {id:"p2",name:"Urban Black",description:"A bold everyday frame with understated matte-black finish.",image:"images/sunglasses-02.svg",price:null},
- {id:"p3",name:"Heritage Club",description:"A refined browline profile inspired by vintage eyewear.",image:"images/sunglasses-03.svg",price:null},
- {id:"p4",name:"Coastal Round",description:"A relaxed rounded frame made for effortless weekends.",image:"images/sunglasses-04.svg",price:null},
- {id:"p5",name:"Velocity Sport",description:"A lightweight sport-inspired look with a wraparound feel.",image:"images/sunglasses-05.svg",price:null},
- {id:"p6",name:"Élite Square",description:"A modern statement frame with a premium polished edge.",image:"images/sunglasses-06.svg",price:null}
+ {id:"p1",name:"Classic Aviator",description:"Timeless metal aviators with a confident, clean silhouette.",image:"sunglasses-01.svg",price:null},
+ {id:"p2",name:"Urban Black",description:"A bold everyday frame with understated matte-black finish.",image:"sunglasses-02.svg",price:null},
+ {id:"p3",name:"Heritage Club",description:"A refined browline profile inspired by vintage eyewear.",image:"sunglasses-03.svg",price:null},
+ {id:"p4",name:"Coastal Round",description:"A relaxed rounded frame made for effortless weekends.",image:"sunglasses-04.svg",price:null},
+ {id:"p5",name:"Velocity Sport",description:"A lightweight sport-inspired look with a wraparound feel.",image:"sunglasses-05.svg",price:null},
+ {id:"p6",name:"Élite Square",description:"A modern statement frame with a premium polished edge.",image:"sunglasses-06.svg",price:null}
 ];
 const $ = s => document.querySelector(s);
 const grid=$("#productGrid"), overlay=$("#overlay"), drawer=$("#cartDrawer"), checkout=$("#checkoutModal"), viewer=$("#viewerModal");
